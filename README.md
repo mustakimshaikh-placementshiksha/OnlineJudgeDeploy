@@ -65,3 +65,4 @@ Windows 下的安装仅供体验，勿在生产环境使用。如有必要，请
 ## 遇到了问题？
 
 请参照: [http://opensource.qduoj.com/](http://opensource.qduoj.com/#/onlinejudge/faq) ，如有其他问题请入群讨论或提issue。
+# OnlineJudgeDeploy
